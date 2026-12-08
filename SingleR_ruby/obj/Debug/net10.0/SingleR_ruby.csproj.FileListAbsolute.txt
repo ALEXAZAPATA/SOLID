@@ -1,0 +1,15 @@
+C:\Users\kaarg\Desktop\SOLID\SingleR_ruby\bin\Debug\net10.0\SingleR_ruby.exe
+C:\Users\kaarg\Desktop\SOLID\SingleR_ruby\bin\Debug\net10.0\SingleR_ruby.deps.json
+C:\Users\kaarg\Desktop\SOLID\SingleR_ruby\bin\Debug\net10.0\SingleR_ruby.runtimeconfig.json
+C:\Users\kaarg\Desktop\SOLID\SingleR_ruby\bin\Debug\net10.0\SingleR_ruby.dll
+C:\Users\kaarg\Desktop\SOLID\SingleR_ruby\bin\Debug\net10.0\SingleR_ruby.pdb
+C:\Users\kaarg\Desktop\SOLID\SingleR_ruby\obj\Debug\net10.0\SingleR_ruby.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaarg\Desktop\SOLID\SingleR_ruby\obj\Debug\net10.0\SingleR_ruby.AssemblyInfoInputs.cache
+C:\Users\kaarg\Desktop\SOLID\SingleR_ruby\obj\Debug\net10.0\SingleR_ruby.AssemblyInfo.cs
+C:\Users\kaarg\Desktop\SOLID\SingleR_ruby\obj\Debug\net10.0\SingleR_ruby.csproj.CoreCompileInputs.cache
+C:\Users\kaarg\Desktop\SOLID\SingleR_ruby\obj\Debug\net10.0\SingleR_ruby.sourcelink.json
+C:\Users\kaarg\Desktop\SOLID\SingleR_ruby\obj\Debug\net10.0\SingleR_ruby.dll
+C:\Users\kaarg\Desktop\SOLID\SingleR_ruby\obj\Debug\net10.0\refint\SingleR_ruby.dll
+C:\Users\kaarg\Desktop\SOLID\SingleR_ruby\obj\Debug\net10.0\SingleR_ruby.pdb
+C:\Users\kaarg\Desktop\SOLID\SingleR_ruby\obj\Debug\net10.0\SingleR_ruby.genruntimeconfig.cache
+C:\Users\kaarg\Desktop\SOLID\SingleR_ruby\obj\Debug\net10.0\ref\SingleR_ruby.dll
